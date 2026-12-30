@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171121">
+  <meta name="description" content="Explore Gem Lane, an independent Mobile Legends rewards concept with animated skin showcases and a diamond pack planner.">
+  <title>Gem Lane — Diamond rewards</title>
+  <link rel="icon" href="gem.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="angela.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="gem" viewBox="0 0 64 52">
+      <path fill="#38bdf8" d="M12 2h40l12 15-32 35L0 17z"/>
+      <path fill="#b7f5ff" d="M12 2h18l-8 15H0z"/>
+      <path fill="#59dcff" d="M30 2h22L42 17H22z"/>
+      <path fill="#1475e9" d="M52 2l12 15H42zM0 17h22l10 35z"/>
+      <path fill="#3455e8" d="M22 17h20L32 52z"/>
+      <path fill="#168cf4" d="M42 17h22L32 52z"/>
+      <path fill="#e3fcff" opacity=".8" d="M12 2h40L30 4 1 17z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Gem Lane home"><svg aria-hidden="true"><use href="#gem"/></svg><span>gemlane</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#how">How it works</a><a href="#packs">Diamond packs</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="header-action" href="#packs">Explore packs <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation"><span></span><span></span><span></span></summary>
+        <nav aria-label="Mobile navigation"><a href="#how">How it works</a><a href="#packs">Diamond packs</a><a href="#faq">FAQ</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="scene" id="scene" aria-hidden="true">
+        <div class="scene-layer is-current"><img src="angela.webp" alt="" width="1200" height="720" fetchpriority="high" decoding="async"></div>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Mobile Legends rewards</p>
+          <h1 id="hero-title">Spare minutes in.<br><span>Diamonds out.</span></h1>
+          <p class="hero-lead">Explore the Gem Lane rewards concept. Plan a diamond pack and see how points can take you there.</p>
+          <div class="hero-actions">
+            <a class="primary" href="#packs">Explore diamond packs <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="#how">How it works <span aria-hidden="true">↘</span></a>
+          </div>
+          <p class="hero-note">Independent fan concept · Interactive preview</p>
+        </div>
+      </div>
+      <div class="scene-controls">
+        <div class="scene-caption"><span id="skin-name">Angela</span><small id="skin-title">Floral Elf · Collector</small></div>
+        <div class="scene-buttons">
+          <button id="motion" type="button" aria-label="Pause skin animation" title="Pause animation">Ⅱ</button>
+          <button id="prev" type="button" aria-label="Previous skin">‹</button>
+          <span class="scene-count" id="scene-count" aria-hidden="true">01 / 04</span>
+          <button id="next" type="button" aria-label="Next skin">›</button>
+        </div>
+      </div>
+    </section>
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow"><span class="dot"></span> The process</p><h2 id="how-title">How Gem Lane works</h2><p>Three steps from an offer to a diamond reward.</p></div>
+        <ol class="steps">
+          <li><span class="step-number">01</span><h3>Choose an offer</h3><p>Browse available surveys, games and tasks. Check the requirements before starting.</p></li>
+          <li><span class="step-number">02</span><h3>Collect points</h3><p>After a partner verifies a completion, eligible points can be added to your balance.</p></li>
+          <li><span class="step-number">03</span><h3>Redeem diamonds</h3><p>Choose a pack and confirm the Player ID and Zone ID for delivery.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section packs" id="packs" aria-labelledby="packs-title">
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow"><span class="dot"></span> Pack planner</p><h2 id="packs-title">Choose your diamond goal</h2><p>Select a pack to see its point target. Your selection stays on this device.</p></div>
+        <div class="pack-layout">
+          <div class="pack-grid" id="pack-grid" role="group" aria-label="Diamond packs">
+            <button type="button" class="pack is-selected" data-diamonds="86" data-points="1000" aria-pressed="true"><svg aria-hidden="true"><use href="#gem"/></svg><strong>86</strong><span>diamonds</span><small>1,000 points</small></button>
+            <button type="button" class="pack" data-diamonds="172" data-points="1900" aria-pressed="false"><svg aria-hidden="true"><use href="#gem"/></svg><strong>172</strong><span>diamonds</span><small>1,900 points</small></button>
+            <button type="button" class="pack" data-diamonds="344" data-points="3600" aria-pressed="false"><svg aria-hidden="true"><use href="#gem"/></svg><strong>344</strong><span>diamonds</span><small>3,600 points</small></button>
+            <button type="button" class="pack" data-diamonds="570" data-points="5700" aria-pressed="false"><svg aria-hidden="true"><use href="#gem"/></svg><strong>570</strong><span>diamonds</span><small>5,700 points</small></button>
+            <button type="button" class="pack" data-diamonds="1110" data-points="10600" aria-pressed="false"><svg aria-hidden="true"><use href="#gem"/></svg><strong>1,110</strong><span>diamonds</span><small>10,600 points</small></button>
+          </div>
+          <aside class="goal-panel" aria-label="Selected goal">
+            <span class="goal-label">Selected goal</span>
+            <strong id="goal-name">86 diamonds</strong>
+            <p id="goal-cost" aria-live="polite">1,000 points needed</p>
+            <label for="balance">Try a point balance</label>
+            <input id="balance" type="number" min="0" max="1000000" step="1" value="0" inputmode="numeric">
+            <div class="meter" role="progressbar" aria-label="Example goal progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="meter-fill"></span></div>
+            <p id="remaining" aria-live="polite">1,000 points to go</p>
+            <small>Calculator only. No points are credited or redeemed here.</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-inner faq-layout">
+        <div class="section-heading"><p class="eyebrow"><span class="dot"></span> Details</p><h2 id="faq-title">Common questions</h2></div>
+        <div class="questions">
+          <details><summary>Is this a live rewards service?</summary><p>This GitHub Pages site is an interactive preview. Accounts, partner offers and diamond delivery require the server-backed Gem Lane app.</p></details>
+          <details><summary>What information is needed for delivery?</summary><p>A live delivery flow would use your MLBB Player ID and Zone ID. Never share your game password or login code.</p></details>
+          <details><summary>Are these official Mobile Legends rewards?</summary><p>Gem Lane is an independent fan concept and is not affiliated with or endorsed by Moonton. Skin artwork belongs to its respective owners.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#gem"/></svg><span>gemlane</span></a><span>Independent fan concept</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
